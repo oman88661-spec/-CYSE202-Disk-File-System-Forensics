@@ -8,7 +8,7 @@ CYSE202 – Forensic Fundamentals and Investigations
 Disk and File System Forensics using Autopsy.
 
 ## Group Members
-Write the names of all group members here.
+1
 
 ## Case Scenario
 A company suspects that an employee deleted important company documents. We used Autopsy to investigate deleted files.
